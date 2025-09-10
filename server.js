@@ -13,6 +13,7 @@ app.get("/api/items", (req, res) => {
     res.json(items);
 });
 
+// RUN server.js FIRST THEN npm run dev while in vue folder
 const server = app.listen(8080, () => {
     const host = server.address().address;
     const port = server.address().port;

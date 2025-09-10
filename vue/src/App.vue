@@ -4,7 +4,7 @@ import { ref, onMounted } from "vue";
 const items = ref([]);
 
 onMounted(async () => {
-  const res = await fetch("http://localhost:3000/api/items");
+  const res = await fetch("http://localhost:8080/api/items");
   items.value = await res.json();
 });
 </script>
